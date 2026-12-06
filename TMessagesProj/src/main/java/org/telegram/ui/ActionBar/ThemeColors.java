@@ -983,8 +983,6 @@ public class ThemeColors {
         defaultColors[key_chat_outBubble] = 0xFF30343A;
         defaultColors[key_chat_inBubbleSelected] = 0xFF292D32;
         defaultColors[key_chat_outBubbleSelected] = 0xFF42474D;
-        defaultColors[key_chat_inTime] = 0xFFBFC3C7;
-        defaultColors[key_chat_outTime] = 0xFFE1E3E5;
         defaultColors[key_chat_inFileBackground] = 0xFF292D32;
         defaultColors[key_chat_outFileBackground] = 0xFF3A3F45;
         defaultColors[key_chat_inFileNameText] = 0xFFF1F2F3;
