@@ -11,9 +11,9 @@ import java.util.HashMap;
 
 public class ThemeColors {
 
-    public static final int TELEGRAM_COLOR = 0xFF229AF0;        // -14509328
-    public static final int TELEGRAM_COLOR_TEXT = 0xFF298ACF;   // -14054705
-    public static final int DEFAULT_BLACK_TEXT = 0xFF1A1D21;   // -15065823
+    public static final int TELEGRAM_COLOR = 0xFFBFC3C7;        // -14509328
+    public static final int TELEGRAM_COLOR_TEXT = 0xFFE1E3E5;   // -14054705
+    public static final int DEFAULT_BLACK_TEXT = 0xFFF1F2F3;   // -15065823
 
     private static SparseArray<String> colorKeysMap;
     private static HashMap<String, Integer> colorKeysStringMap;
@@ -927,6 +927,82 @@ public class ThemeColors {
         defaultColors[key_telegram_color_dialogsLogo] = 0xFF168bdb;
         defaultColors[key_telegram_color] = TELEGRAM_COLOR;
         defaultColors[key_telegram_color_text] = TELEGRAM_COLOR_TEXT;
+
+
+        // APACHE monochrome default palette: deep black, graphite and silver.
+        defaultColors[key_dialogBackground] = 0xFF090A0C;
+        defaultColors[key_dialogBackgroundGray] = 0xFF15171A;
+        defaultColors[key_dialogTextBlack] = 0xFFF1F2F3;
+        defaultColors[key_dialogTextLink] = 0xFFD5D8DB;
+        defaultColors[key_dialogTextBlue] = 0xFFD5D8DB;
+        defaultColors[key_dialogTextBlue2] = 0xFFBFC3C7;
+        defaultColors[key_dialogTextGray] = 0xFFBFC3C7;
+        defaultColors[key_dialogTextGray2] = 0xFF92979C;
+        defaultColors[key_dialogIcon] = 0xFFD5D8DB;
+        defaultColors[key_dialogGrayLine] = 0xFF30343A;
+        defaultColors[key_dialogTopBackground] = 0xFF17191D;
+        defaultColors[key_dialogInputField] = 0xFF34383D;
+        defaultColors[key_dialogInputFieldActivated] = 0xFFBFC3C7;
+        defaultColors[key_dialogButton] = 0xFFD5D8DB;
+        defaultColors[key_windowBackgroundWhite] = 0xFF090A0C;
+        defaultColors[key_windowBackgroundGray] = 0xFF111316;
+        defaultColors[key_windowBackgroundWhiteBlackText] = 0xFFF1F2F3;
+        defaultColors[key_windowBackgroundWhiteGrayText] = 0xFFBFC3C7;
+        defaultColors[key_windowBackgroundWhiteGrayText2] = 0xFF92979C;
+        defaultColors[key_windowBackgroundWhiteGrayIcon] = 0xFFD5D8DB;
+        defaultColors[key_windowBackgroundWhiteHintText] = 0xFF777D83;
+        defaultColors[key_windowBackgroundWhiteBlueText] = 0xFFD5D8DB;
+        defaultColors[key_windowBackgroundWhiteBlueText2] = 0xFFBFC3C7;
+        defaultColors[key_windowBackgroundWhiteBlueText3] = 0xFFD5D8DB;
+        defaultColors[key_windowBackgroundWhiteBlueText4] = 0xFFBFC3C7;
+        defaultColors[key_windowBackgroundWhiteBlueButton] = 0xFFBFC3C7;
+        defaultColors[key_windowBackgroundWhiteBlueIcon] = 0xFFD5D8DB;
+        defaultColors[key_windowBackgroundWhiteValueText] = 0xFFD5D8DB;
+        defaultColors[key_windowBackgroundWhiteLinkText] = 0xFFD5D8DB;
+        defaultColors[key_windowBackgroundWhiteInputField] = 0xFF30343A;
+        defaultColors[key_windowBackgroundWhiteInputFieldActivated] = 0xFFBFC3C7;
+        defaultColors[key_switchTrackChecked] = 0xFFBFC3C7;
+        defaultColors[key_checkboxSquareBackground] = 0xFFBFC3C7;
+        defaultColors[key_radioBackgroundChecked] = 0xFFBFC3C7;
+        defaultColors[key_divider] = 0xFF292D32;
+        defaultColors[key_graySection] = 0xFF111316;
+        defaultColors[key_graySectionText] = 0xFFBFC3C7;
+        defaultColors[key_actionBarDefault] = 0xFF090A0C;
+        defaultColors[key_actionBarDefaultIcon] = 0xFFD5D8DB;
+        defaultColors[key_actionBarDefaultTitle] = 0xFFF1F2F3;
+        defaultColors[key_actionBarDefaultSubtitle] = 0xFF92979C;
+        defaultColors[key_actionBarDefaultSearch] = 0xFFF1F2F3;
+        defaultColors[key_actionBarDefaultSearchPlaceholder] = 0xFF92979C;
+        defaultColors[key_actionBarDefaultSubmenuBackground] = 0xFF17191D;
+        defaultColors[key_chats_name] = 0xFFF1F2F3;
+        defaultColors[key_chats_message] = 0xFFBFC3C7;
+        defaultColors[key_chats_date] = 0xFF92979C;
+        defaultColors[key_chats_unreadCounter] = 0xFF777D83;
+        defaultColors[key_chats_archiveBackground] = 0xFF777D83;
+        defaultColors[key_chat_inBubble] = 0xFF191C20;
+        defaultColors[key_chat_outBubble] = 0xFF30343A;
+        defaultColors[key_chat_inBubbleSelected] = 0xFF292D32;
+        defaultColors[key_chat_outBubbleSelected] = 0xFF42474D;
+        defaultColors[key_chat_inTime] = 0xFFBFC3C7;
+        defaultColors[key_chat_outTime] = 0xFFE1E3E5;
+        defaultColors[key_chat_inFileBackground] = 0xFF292D32;
+        defaultColors[key_chat_outFileBackground] = 0xFF3A3F45;
+        defaultColors[key_chat_inFileNameText] = 0xFFF1F2F3;
+        defaultColors[key_chat_outFileNameText] = 0xFFF1F2F3;
+        defaultColors[key_chat_inFileInfoText] = 0xFFBFC3C7;
+        defaultColors[key_chat_outFileInfoText] = 0xFFD5D8DB;
+        defaultColors[key_premiumGradient0] = 0xFF777D83;
+        defaultColors[key_premiumGradient1] = 0xFFBFC3C7;
+        defaultColors[key_premiumGradient2] = 0xFFE1E3E5;
+        defaultColors[key_premiumGradient3] = 0xFF92979C;
+        defaultColors[key_premiumGradient4] = 0xFF5E646B;
+        defaultColors[key_premiumGradientBackground1] = 0xFF777D83;
+        defaultColors[key_premiumGradientBackground2] = 0xFFBFC3C7;
+        defaultColors[key_premiumGradientBackground3] = 0xFFE1E3E5;
+        defaultColors[key_premiumGradientBackground4] = 0xFF5E646B;
+        defaultColors[key_premiumGradientBackgroundOverlay] = 0xFF090A0C;
+        defaultColors[key_starsGradient1] = 0xFFE1E3E5;
+        defaultColors[key_starsGradient2] = 0xFF777D83;
 
         return defaultColors;
     }
